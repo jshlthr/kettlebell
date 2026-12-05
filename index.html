@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="standard">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kettlebell Workout</title>
+<meta name="description" content="Kettlebell move guide, workout of the day and set log. Works offline; your log stays on this phone.">
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <h1 id="title">Kettlebell</h1>
+  <p id="offline-flag" class="flag" hidden>Offline: videos need internet</p>
+</header>
+<main id="view" tabindex="-1" aria-live="polite"><p class="pad">Loading…</p></main>
+<aside aria-label="Timer and messages">
+<div id="rest" class="rest" hidden role="timer" aria-label="Rest timer">
+  <span id="rest-time" class="rest-time">1:30</span><span class="rest-label">rest</span>
+  <button type="button" class="btn small" data-act="rest-skip">Skip</button>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</aside>
+<nav class="tabs" aria-label="Main">
+  <a href="#/today" data-tab="today">Today</a>
+  <a href="#/moves" data-tab="moves">Moves</a>
+  <a href="#/history" data-tab="history">History</a>
+  <a href="#/data" data-tab="data">Data</a>
+</nav>
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+<noscript><p class="pad">This app needs JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

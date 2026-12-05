@@ -1,0 +1,1370 @@
+{
+ "schema": 1,
+ "build": {
+  "source": "content.json",
+  "source_kind": "json",
+  "plan_kind": "beginner-v1",
+  "generated": "2026-12-05T15:16:49-05:00",
+  "warnings": [
+   "source has no intro; using intro text from the movement guide"
+  ],
+  "redacted": true
+ },
+ "intro": {
+  "howto": [
+   "Glance at the picture/name, check Works, then follow the 3–5 Form cues for that move.",
+   "Form over load: pick a bell you can control for every rep; stop the set when form slips.",
+   "Stop if you feel sharp pain and stop there."
+  ],
+  "current_five": "Your existing lifts: goblet squat, KB deadlift, two-hand swing, single-arm press, suitcase carry. Start a session with one of these, then add one new move at a time.",
+  "note": "Goblet clean and high pull are left out for now — add them only after the deadlift and two-hand swing are solid.",
+  "links": [
+   "https://www.acefitness.org/resources/everyone/exercise-library/equipment/kettlebells/",
+   "https://www.acefitness.org/resources/pros/expert-articles/6526/one-weight-workout-kettlebell/"
+  ]
+ },
+ "groups": [
+  {
+   "id": "hinge",
+   "name": "Hinge"
+  },
+  {
+   "id": "squat",
+   "name": "Squat"
+  },
+  {
+   "id": "press",
+   "name": "Press"
+  },
+  {
+   "id": "pull",
+   "name": "Pull / Row"
+  },
+  {
+   "id": "carry",
+   "name": "Carry"
+  },
+  {
+   "id": "core",
+   "name": "Core"
+  },
+  {
+   "id": "get-up",
+   "name": "Get-up"
+  }
+ ],
+ "moves": [
+  {
+   "id": "kb-deadlift",
+   "name": "KB Deadlift",
+   "group": "hinge",
+   "works": "Glutes, hamstrings, back, grip",
+   "cues": [
+    "Feet hip-width, bell between your feet",
+    "Push hips back, soft knees, flat back, chest tall",
+    "Grip hard, push the floor away to stand up",
+    "Squeeze glutes at the top, ribs down"
+   ],
+   "avoid": [
+    "Squatting the bell down",
+    "Rounding your back to reach the bell"
+   ],
+   "easier": "Raise the bell on a low step or books; shorter range",
+   "harder": "Slow 3-second lower; pause just below the knees",
+   "videos": [
+    {
+     "id": "edUeCfJakw8",
+     "title": "How To Start Lifting Weights: Learn The Kettlebell Deadlift",
+     "source": "Dr. Carl Baird",
+     "short": true,
+     "note": "PT-coached kettlebell deadlift basics",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "7Ogkl0HEqLc",
+     "title": "The Elevated Kettlebell Deadlift - Learn to Deadlift Without Pain And Injury",
+     "source": "Dr. Carl Baird",
+     "short": true,
+     "note": "Elevated-bell version: the easier start for a sensitive back",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 1,
+   "back_caution": true,
+   "note": "First hinge to learn. Start here and get it clean before swings."
+  },
+  {
+   "id": "goblet-squat",
+   "name": "Goblet Squat",
+   "group": "squat",
+   "works": "Quads, glutes, core, upper back",
+   "cues": [
+    "Hold the bell at your chest, elbows tucked under it",
+    "Feet shoulder-width, toes slightly out",
+    "Sit down between your heels, knees over toes",
+    "Chest tall; push through the whole foot to stand"
+   ],
+   "avoid": [
+    "Knees caving in as you stand",
+    "Heels lifting off the floor"
+   ],
+   "easier": "Squat to a chair or box and lightly touch it",
+   "harder": "Pause 2 seconds at the bottom; slower lower",
+   "videos": [
+    {
+     "id": "FQTcl4MTHIY",
+     "title": "Goblet Squat Technique in 60 Seconds",
+     "source": "Mark Wildman",
+     "short": true,
+     "note": "Short: goblet squat technique, 60 sec",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "aUrwuzIIf-I",
+     "title": "The Goblet Squat | Kettlebell Exercises For Beginners",
+     "source": "Dr. Carl Baird",
+     "short": true,
+     "note": "Short: PT beginner goblet squat",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 2,
+   "back_caution": false
+  },
+  {
+   "id": "two-hand-swing",
+   "name": "Two-Hand Swing",
+   "group": "hinge",
+   "works": "Glutes, hamstrings, lats, grip (power)",
+   "cues": [
+    "Hike the bell back like a football snap, forearms inside thighs",
+    "Snap hips forward; the bell floats to chest height",
+    "Arms stay loose like ropes; power comes from the hips",
+    "Stand tall at the top: glutes tight, ribs down",
+    "Let the bell fall and hinge late"
+   ],
+   "avoid": [
+    "Lifting the bell with your arms",
+    "Squatting the swing",
+    "Leaning back at the top"
+   ],
+   "easier": "KB deadlift and dead-stop swings (bell resets on the floor every rep)",
+   "harder": "Crisp sets of 5 with a heavier bell, same form",
+   "videos": [
+    {
+     "id": "kaeYwuRC_bA",
+     "title": "Perfect Kettlebell Swing Form",
+     "source": "Kettlebell Kings",
+     "short": true,
+     "note": "Short: clean two-hand swing form to copy",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "AH0MF6YbwZk",
+     "title": "Kettlebell Swing Technique",
+     "source": "Bij & Gab - Kettlebell Athletes",
+     "short": true,
+     "note": "Short: swing technique cues",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 3,
+   "back_caution": true,
+   "rib_caution": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
+   "note": "Add in week 2 only if the deadlift is clean and your back is pain-free."
+  },
+  {
+   "id": "single-arm-press",
+   "name": "Single-Arm Press",
+   "group": "press",
+   "works": "Shoulders, triceps, core",
+   "cues": [
+    "Bell at your shoulder, wrist straight, elbow under it",
+    "Squeeze the handle; glutes and core tight",
+    "Press straight up until your arm is by your ear",
+    "Lower slowly back to the shoulder"
+   ],
+   "avoid": [
+    "Leaning away or arching your back to finish",
+    "Bending the wrist back"
+   ],
+   "easier": "Lighter bell, or a small knee dip (push press)",
+   "harder": "Half-kneeling press; slow 3-second lower",
+   "videos": [
+    {
+     "id": "s0fgdXMuP1o",
+     "title": "Don't make these mistakes pressing a kettlebell...",
+     "source": "Bij & Gab - Kettlebell Athletes",
+     "short": true,
+     "note": "Short: common mistakes pressing a kettlebell",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "1vMWeq9DPzA",
+     "title": "Inhale for a Stronger Kettlebell Press | StrongFirst",
+     "source": "StrongFirst",
+     "short": true,
+     "note": "Short: StrongFirst bracing/breathing for the press",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 4,
+   "back_caution": false
+  },
+  {
+   "id": "single-arm-row",
+   "name": "Single-Arm Bent-Over Row",
+   "group": "pull",
+   "works": "Lats, upper back, biceps, grip",
+   "cues": [
+    "Hinge back with a flat back; free hand on your thigh or a chair",
+    "Row the bell to your ribs, elbow close to your body",
+    "Shoulder stays down, away from your ear",
+    "Lower slowly until the arm is straight"
+   ],
+   "avoid": [
+    "Twisting your torso open to lift the bell",
+    "Standing up taller each rep"
+   ],
+   "easier": "Chest supported: free forearm on a chair seat or bench",
+   "harder": "Pause 2 seconds with the bell at your ribs",
+   "videos": [
+    {
+     "id": "1fSk8shAVPE",
+     "title": "Upper Body Kettlebell Exercise For Beginners | Single Arm Kettlebell Row",
+     "source": "Dr. Carl Baird",
+     "short": true,
+     "note": "Short: PT single-arm kettlebell row",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "Im27U7BKrII",
+     "title": "Single Arm Bent Over Row | Kettlebell Athletes",
+     "source": "Bij & Gab - Kettlebell Athletes",
+     "short": false,
+     "note": "Single-arm bent-over row demo",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 5,
+   "back_caution": true
+  },
+  {
+   "id": "suitcase-carry",
+   "name": "Suitcase Carry",
+   "group": "carry",
+   "works": "Side core, grip, glutes (one side at a time)",
+   "cues": [
+    "One bell in one hand, other hand free",
+    "Stand perfectly tall; do not lean away from the bell",
+    "Walk slow, hips level, ribs down",
+    "Same distance on the other side"
+   ],
+   "avoid": [
+    "Leaning sideways away from the weight",
+    "Shrugging the shoulder up"
+   ],
+   "easier": "Lighter bell; shorter walks",
+   "harder": "Heavier bell; slow walk with a mid-way pause",
+   "videos": [
+    {
+     "id": "y-hn_Ha1-RE",
+     "title": "How To Perform The Suitcase Carry",
+     "source": "Dr. Carl Baird",
+     "short": false,
+     "note": "PT: how to perform the suitcase carry",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "U-Fd3OfNY_o",
+     "title": "Kettlebell Suitcase Carry",
+     "source": "upLIFT Kettlebell Club",
+     "short": false,
+     "note": "Kettlebell suitcase carry demo",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 6,
+   "back_caution": false
+  },
+  {
+   "id": "farmer-carry",
+   "name": "Farmer Carry",
+   "group": "carry",
+   "works": "Grip, core, upper back, glutes",
+   "cues": [
+    "One bell in each hand, stand tall like carrying suitcases",
+    "Shoulders down, ribs down, grip hard",
+    "Short, even steps; walk slow",
+    "Breathe steadily behind a braced core"
+   ],
+   "avoid": [
+    "Shrugging the bells up toward your ears",
+    "Leaning back"
+   ],
+   "easier": "Lighter bells; shorter walks (room length)",
+   "harder": "Heavier bells; longer walks without putting them down",
+   "videos": [
+    {
+     "id": "uLkDyV12ky0",
+     "title": "How To Perform The Farmer’s Carry For Less Lower Back Pain",
+     "source": "Dr. Carl Baird",
+     "short": true,
+     "note": "Short: PT farmer's carry for the lower back",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "JgiEIPi7g7Y",
+     "title": "Farmer's Carry With Kettlebells",
+     "source": "Girls Gone Strong | Women's Health & Fitness",
+     "short": false,
+     "note": "Farmer's carry with kettlebells",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 7,
+   "back_caution": false,
+   "note": "Needs two bells. With one bell, do the suitcase carry on both sides instead."
+  },
+  {
+   "id": "halo",
+   "name": "Halo",
+   "group": "press",
+   "works": "Shoulders, triceps, core (shoulder warm-up)",
+   "cues": [
+    "Hold the bell upside-down by the horns at chest height",
+    "Circle it slowly around your head, close to your head",
+    "Ribs down, glutes tight; do not lean back",
+    "Switch direction each set"
+   ],
+   "avoid": [
+    "Flaring ribs and arching your back",
+    "Making the circle fast or wide"
+   ],
+   "easier": "Lightest bell; smaller, slower circles",
+   "harder": "Half-kneeling halo (one knee down)",
+   "videos": [
+    {
+     "id": "Mm6xwOgLZRc",
+     "title": "The 60 Second Kettlebell Halo",
+     "source": "Mark Wildman",
+     "short": true,
+     "note": "Short: 60-second kettlebell halo",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "RUunONDh3IA",
+     "title": "Kettlebell Halo for Full Body Mobility Kettlebell Athletes",
+     "source": "Bij & Gab - Kettlebell Athletes",
+     "short": true,
+     "note": "Short: halo for full-body mobility",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 8,
+   "back_caution": false,
+   "note": "Warm-up move, not a strength lift. Use the lightest bell."
+  },
+  {
+   "id": "dead-bug",
+   "name": "Dead Bug",
+   "group": "core",
+   "works": "Deep core, front of trunk",
+   "cues": [
+    "Lie on your back, arms up, knees bent over hips",
+    "Press your low back gently into the floor",
+    "Reach one arm back and the opposite leg out, slow",
+    "Breathe out as you reach; return and switch"
+   ],
+   "avoid": [
+    "Low back arching off the floor"
+   ],
+   "easier": "Keep knees bent and tap one heel down at a time",
+   "harder": "Hold a light bell in both hands while the legs move",
+   "videos": [
+    {
+     "id": "xSaSRrsRDHo",
+     "title": "The Kettlebell Dead Bug Exercise For Less Lower Back Pain",
+     "source": "Dr. Carl Baird",
+     "short": true,
+     "note": "Short: PT kettlebell dead bug for low-back comfort",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "YJcUbJ9rpMo",
+     "title": "Dead Bug with Heel Slides with a Neutral Spine",
+     "source": "Girls Gone Strong | Women's Health & Fitness",
+     "short": true,
+     "note": "Short: heel-slide dead bug, neutral spine (easier version)",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 9,
+   "back_caution": false,
+   "note": "Back-friendly. Stays in the plan even on back-caution days if it is pain-free."
+  },
+  {
+   "id": "tgu-step",
+   "name": "Turkish Get-Up (Step Version)",
+   "group": "get-up",
+   "works": "Core, shoulders, hips, glutes (full body)",
+   "cues": [
+    "Lie on your back, light bell pressed up, same-side knee bent",
+    "Roll to your free elbow, then free hand; eyes on the bell",
+    "Lift hips, sweep the straight leg back to kneeling",
+    "Stand up tall; reverse every step to come back down"
+   ],
+   "avoid": [
+    "Rushing the steps",
+    "Letting the top wrist bend back"
+   ],
+   "easier": "No weight (shoe on your fist) and half get-ups only: lie down to elbow to hand and back",
+   "harder": "Full get-up with a heavier bell and pauses at each step",
+   "videos": [
+    {
+     "id": "r_sJKLowdak",
+     "title": "Half Turkish Get Up - OPEX Exercise Library",
+     "source": "OPEX Fitness",
+     "short": false,
+     "note": "Half get-up demo (the beginner version)",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "0bWRPC49-KI",
+     "title": "Turkish Get-Up Basics",
+     "source": "StrongFirst",
+     "short": false,
+     "note": "StrongFirst get-up basics, full sequence",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "basic",
+   "order": 10,
+   "back_caution": false,
+   "rib_caution": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
+   "note": "Start with the half get-up (to the hand), no weight. The full get-up is added later."
+  },
+  {
+   "id": "floor-press",
+   "name": "KB Floor Press",
+   "group": "press",
+   "works": "Chest, triceps, shoulders (lying press)",
+   "cues": [
+    "Lie on your back, bell at your chest, wrist straight",
+    "Lower until your upper arm lightly touches the floor",
+    "Press straight up; shoulder stays down, away from your ear",
+    "Feet flat, core braced"
+   ],
+   "avoid": [
+    "Letting the wrist bend back under the bell"
+   ],
+   "easier": "Two hands on one light bell",
+   "harder": "One arm at a time, other arm out for balance",
+   "videos": [
+    {
+     "id": "md0deOTOC08",
+     "title": "Kettlebell 28 - single kb floor press - the basis of integrating chest press with core strength",
+     "source": "Mark Wildman",
+     "short": false,
+     "note": "Single-kettlebell floor press breakdown",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "urU7zjAVwj4",
+     "title": "How To Engage Your Chest During Floor Presses",
+     "source": "Kettlebell Kings",
+     "short": true,
+     "note": "Short: engage the chest on the floor press",
+     "label": "Tip, not a full demo: how to engage the chest",
+     "status": "confirmed"
+    }
+   ],
+   "level": "next",
+   "order": 11,
+   "back_caution": false,
+   "rib_caution": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
+   "note": "Easy on the back and shoulder. Good swap for the press on a rough day."
+  },
+  {
+   "id": "kb-rdl",
+   "name": "KB Romanian Deadlift",
+   "group": "hinge",
+   "works": "Hamstrings, glutes, back",
+   "cues": [
+    "Hold the bell close in front of your thighs",
+    "Soft knees; push hips back until hamstrings load",
+    "Bell stays close to your legs the whole way",
+    "Drive hips forward to stand, glutes tight"
+   ],
+   "avoid": [
+    "Locking knees straight and reaching down with your back",
+    "Letting the bell drift away from your legs"
+   ],
+   "easier": "Shorter range: stop at the knees",
+   "harder": "Single-leg version, free hand reaching for balance",
+   "videos": [
+    {
+     "id": "V6XTfsdX_V8",
+     "title": "Kettlebell Romanian Deadlift",
+     "source": "Girls Gone Strong | Women's Health & Fitness",
+     "short": false,
+     "note": "Kettlebell RDL demo",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "M6fGnnNR4bQ",
+     "title": "U.S. Marine Corps Fitness - Kettlebell Romanian Deadlift",
+     "source": "U.S. Forces Fitness",
+     "short": false,
+     "note": "Kettlebell RDL demo (Marine Corps fitness)",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "next",
+   "order": 12,
+   "back_caution": true,
+   "note": "Add after the deadlift feels easy. No verified Short found for this move."
+  },
+  {
+   "id": "goblet-split-squat",
+   "name": "Goblet Split Squat",
+   "group": "squat",
+   "works": "Quads, glutes (one leg at a time)",
+   "cues": [
+    "Hold the bell at your chest like the goblet squat",
+    "Long stance, torso tall, most weight on the front foot",
+    "Lower straight down; front knee tracks over toes",
+    "Push through the front foot to stand"
+   ],
+   "avoid": [
+    "A short stance that makes you wobble",
+    "Back knee slamming the floor"
+   ],
+   "easier": "Bodyweight only; hold a wall or chair lightly",
+   "harder": "Back foot raised a little on a low step",
+   "videos": [
+    {
+     "id": "6P9S7flcKds",
+     "title": "Goblet Split Squat (Exercise Library)",
+     "source": "Horton Barbell",
+     "short": false,
+     "note": "Goblet split squat demo",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "RSbHNCBsu38",
+     "title": "Knee Extension Bias Goblet Split Squat",
+     "source": "Functional Bodybuilding",
+     "short": true,
+     "note": "Short: knee-forward goblet split squat variation",
+     "label": "Variation, not the standard demo: knee-forward split squat",
+     "status": "confirmed"
+    }
+   ],
+   "level": "next",
+   "order": 13,
+   "back_caution": false,
+   "note": "Use the Short only after the basic split squat feels steady; it shows a knee-forward variation."
+  },
+  {
+   "id": "double-row",
+   "name": "Double KB Bent-Over Row",
+   "group": "pull",
+   "works": "Lats, upper back, grip (both sides)",
+   "cues": [
+    "One bell outside each foot; hinge back, flat back",
+    "Row both bells to your lower ribs together",
+    "Squeeze shoulder blades; neck relaxed",
+    "Lower slowly; keep the hinge position"
+   ],
+   "avoid": [
+    "Standing taller each rep to help the pull",
+    "Rounding your upper back"
+   ],
+   "easier": "One bell at a time (single-arm row)",
+   "harder": "Heavier bells; pause at the top",
+   "videos": [
+    {
+     "id": "raPsTup1NUI",
+     "title": "Dual Kettlebell Bent Over Row",
+     "source": "Functional Bodybuilding",
+     "short": false,
+     "note": "Dual kettlebell bent-over row demo",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "GcuExSjDhok",
+     "title": "Bent Over Double Kettlebell Row",
+     "source": "Movement As Medicine",
+     "short": false,
+     "note": "Double kettlebell row (physio coach)",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "next",
+   "order": 14,
+   "back_caution": true,
+   "note": "Needs two bells."
+  },
+  {
+   "id": "rack-carry",
+   "name": "Rack Carry",
+   "group": "carry",
+   "works": "Core, upper back, shoulders (front-loaded)",
+   "cues": [
+    "Bell at your shoulder, wrist straight, elbow tucked to ribs",
+    "Forearm vertical, knuckles toward the ceiling",
+    "Walk tall, ribs down, breathe steadily",
+    "Switch sides, same distance"
+   ],
+   "avoid": [
+    "Wrist flopping back",
+    "Bell resting loose on the shoulder"
+   ],
+   "easier": "Lighter bell; or hold with two hands at the chest",
+   "harder": "One bell racked and one in the other hand as a suitcase carry",
+   "videos": [
+    {
+     "id": "jumVlXfY1Pc",
+     "title": "Kettlebell Front Rack Carry | HEARTCORE Athletics",
+     "source": "HEARTCORE Athletics",
+     "short": false,
+     "note": "Kettlebell front rack carry demo",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "vvlZkeW9gW4",
+     "title": "How To Fix Your Kettlebell Rack Position",
+     "source": "Kettlebell Kings",
+     "short": true,
+     "note": "Short: how to fix your kettlebell rack position",
+     "label": "Tip, not a full demo: rack position only, not the walk",
+     "status": "confirmed"
+    }
+   ],
+   "level": "next",
+   "order": 15,
+   "back_caution": false
+  },
+  {
+   "id": "plank-pull-through",
+   "name": "KB Plank Pull-Through",
+   "group": "core",
+   "works": "Core, shoulders (anti-rotation)",
+   "cues": [
+    "Start in a plank, bell just outside one hand",
+    "Reach the other hand under you and drag the bell across",
+    "Hips stay still and level; feet a bit wide",
+    "Alternate sides, move slowly"
+   ],
+   "avoid": [
+    "Rocking your hips side to side"
+   ],
+   "easier": "Plank hold or shoulder taps with no bell",
+   "harder": "Feet narrower; heavier bell dragged slowly",
+   "videos": [
+    {
+     "id": "wTinzKzL5Ls",
+     "title": "Core Stability- Kettlebell Plank Pull Through",
+     "source": "Bij & Gab - Kettlebell Athletes",
+     "short": false,
+     "note": "Kettlebell plank pull-through demo",
+     "label": null,
+     "status": "confirmed"
+    },
+    {
+     "id": "fKbu_2L94x8",
+     "title": "Plank KB Pull Through",
+     "source": "Functional Bodybuilding",
+     "short": false,
+     "note": "Plank KB pull-through demo",
+     "label": null,
+     "status": "confirmed"
+    }
+   ],
+   "level": "next",
+   "order": 16,
+   "back_caution": false,
+   "note": "Skip while your shoulders or wrists are cranky. No verified Short found."
+  }
+ ],
+ "plan": {
+  "name": "Beginner kettlebell plan: 3 days a week, 1 or 2 bells",
+  "source": "Beginner plan (version 2026-12-05b (rib update))",
+  "version": "2026-12-05b (rib update)",
+  "notes": [
+   "Weeks 1-2 are deliberately easy: relearn the moves, light bell, RPE 4-5, no swings, no get-ups, no floor press. Form over load.",
+   "3 sessions a week, about 25-35 min. Keep a rest day between sessions. Any non-consecutive days work.",
+   "Stop the set when form slips. Quality reps only. A shorter set with good form beats a long set with bad form."
+  ],
+  "levels": [
+   {
+    "id": "w1",
+    "label": "Week 1",
+    "focus": "Relearn the moves",
+    "change": "No swings, no get-ups, no floor press. Deadlift 3 x 8 is the only hinge; dead bug finisher. Light bell, RPE 4-5, 3+ reps always left."
+   },
+   {
+    "id": "w2",
+    "label": "Week 2",
+    "focus": "Same session, settle in",
+    "change": "Same moves as week 1. RPE 5-6. Add a rep or two where it feels easy. Still no swings or get-ups."
+   },
+   {
+    "id": "w3",
+    "label": "Week 3",
+    "focus": "Add swings, then half get-up",
+    "change": "If weeks 1-2 had no back or rib pain: Deadlift 2 x 8, then dead-stop swings 6 x 5. Next session, if swings were rib-free, swap the dead bug finisher for half get-ups 2 x 3 per side, no weight."
+   },
+   {
+    "id": "w4",
+    "label": "Week 4 (easy)",
+    "focus": "Easy week (deload)",
+    "change": "Cut every move to 2 sets at RPE 5. Keep the same bells."
+   },
+   {
+    "id": "w5",
+    "label": "Week 5+",
+    "focus": "Progress by the rules, add variety",
+    "change": "Swings 8 x 5 if crisp. Rules below pick what changes. Wednesday becomes the Variation day (see phase 2)."
+   }
+  ],
+  "sessions": [
+   {
+    "id": "foundation",
+    "name": "Foundation workout",
+    "label": "Foundation workout (do the same session all 3 days for weeks 1-4)",
+    "warmup": [
+     "Easy march or walk in place: 1 min",
+     "Halo with the lightest bell: 5 each direction",
+     "Dead bug: 5 per side, slow",
+     "Bodyweight hip hinge: hips back, hands sliding down thighs: 8 reps",
+     "Bodyweight squat to a chair or box: 5 reps"
+    ],
+    "warmup_minutes": 5,
+    "cooldown": "2 min: slow walk and 5 slow breaths.",
+    "rest": "Rest 60-90 s between strength sets; swings 30-45 s",
+    "items": [
+     {
+      "move": "kb-deadlift",
+      "block": {
+       "n": 1,
+       "name": "Hinge"
+      },
+      "starts_week": 1,
+      "ends_week": null,
+      "w1": {
+       "sets": 3,
+       "reps": "8",
+       "rest_sec": "60-90",
+       "note": "3 x 8 (weeks 1-2; the only hinge)"
+      },
+      "w2": {
+       "sets": 3,
+       "reps": "8",
+       "rest_sec": "60-90",
+       "note": "3 x 8 (weeks 1-2; the only hinge)"
+      },
+      "w3": {
+       "sets": 2,
+       "reps": "8",
+       "rest_sec": "60-90",
+       "note": "2 x 8, then swings"
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "8",
+       "rest_sec": "60-90",
+       "note": "2 x 8, then swings Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 2,
+       "reps": "8",
+       "rest_sec": "60-90",
+       "note": "2 x 8, then swings Progress by the rules."
+      }
+     },
+     {
+      "move": "two-hand-swing",
+      "block": {
+       "n": 1,
+       "name": "Hinge"
+      },
+      "starts_week": 3,
+      "ends_week": null,
+      "w1": null,
+      "w2": null,
+      "w3": {
+       "sets": 6,
+       "reps": "5",
+       "rest_sec": "30-45",
+       "note": "Dead-stop: bell rests on the floor between reps if form slips. Stop when hips get sloppy."
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "5",
+       "rest_sec": "30-45",
+       "note": "Dead-stop: bell rests on the floor between reps if form slips. Stop when hips get sloppy. Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 8,
+       "reps": "5",
+       "rest_sec": "30-45",
+       "note": "Dead-stop: bell rests on the floor between reps if form slips. Stop when hips get sloppy. Only if crisp."
+      }
+     },
+     {
+      "move": "goblet-squat",
+      "block": {
+       "n": 2,
+       "name": "Squat + pull (superset: one set, then the other, then rest)",
+       "rest_sec": "60"
+      },
+      "starts_week": 1,
+      "ends_week": null,
+      "w1": {
+       "sets": 3,
+       "reps": "6-10",
+       "rest_sec": "60"
+      },
+      "w2": {
+       "sets": 3,
+       "reps": "6-10",
+       "rest_sec": "60"
+      },
+      "w3": {
+       "sets": 3,
+       "reps": "6-10",
+       "rest_sec": "60"
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "6-10",
+       "rest_sec": "60",
+       "note": "Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 3,
+       "reps": "6-10",
+       "rest_sec": "60",
+       "note": "Progress by the rules."
+      }
+     },
+     {
+      "move": "single-arm-row",
+      "block": {
+       "n": 2,
+       "name": "Squat + pull (superset: one set, then the other, then rest)",
+       "rest_sec": "60"
+      },
+      "starts_week": 1,
+      "ends_week": null,
+      "w1": {
+       "sets": 3,
+       "reps": "8-12",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Free hand on a chair or thigh"
+      },
+      "w2": {
+       "sets": 3,
+       "reps": "8-12",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Free hand on a chair or thigh"
+      },
+      "w3": {
+       "sets": 3,
+       "reps": "8-12",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Free hand on a chair or thigh"
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "8-12",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Free hand on a chair or thigh Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 3,
+       "reps": "8-12",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Free hand on a chair or thigh Progress by the rules."
+      }
+     },
+     {
+      "move": "single-arm-press",
+      "block": {
+       "n": 3,
+       "name": "Press + carry (superset)",
+       "rest_sec": "60"
+      },
+      "starts_week": 1,
+      "ends_week": null,
+      "w1": {
+       "sets": 3,
+       "reps": "5-8",
+       "per_side": true,
+       "rest_sec": "60"
+      },
+      "w2": {
+       "sets": 3,
+       "reps": "5-8",
+       "per_side": true,
+       "rest_sec": "60"
+      },
+      "w3": {
+       "sets": 3,
+       "reps": "5-8",
+       "per_side": true,
+       "rest_sec": "60"
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "5-8",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 3,
+       "reps": "5-8",
+       "per_side": true,
+       "rest_sec": "60",
+       "note": "Progress by the rules."
+      }
+     },
+     {
+      "move": "suitcase-carry",
+      "block": {
+       "n": 3,
+       "name": "Press + carry (superset)",
+       "rest_sec": "60"
+      },
+      "starts_week": 1,
+      "ends_week": null,
+      "w1": {
+       "sets": 3,
+       "reps": "20-30",
+       "per_side": true,
+       "unit": "steps",
+       "rest_sec": "60",
+       "note": "About one room length each way"
+      },
+      "w2": {
+       "sets": 3,
+       "reps": "20-30",
+       "per_side": true,
+       "unit": "steps",
+       "rest_sec": "60",
+       "note": "About one room length each way"
+      },
+      "w3": {
+       "sets": 3,
+       "reps": "20-30",
+       "per_side": true,
+       "unit": "steps",
+       "rest_sec": "60",
+       "note": "About one room length each way"
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "20-30",
+       "per_side": true,
+       "unit": "steps",
+       "rest_sec": "60",
+       "note": "About one room length each way Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 3,
+       "reps": "20-30",
+       "per_side": true,
+       "unit": "steps",
+       "rest_sec": "60",
+       "note": "About one room length each way Progress by the rules."
+      }
+     },
+     {
+      "move": "dead-bug",
+      "block": {
+       "n": 4,
+       "name": "Finisher"
+      },
+      "starts_week": 1,
+      "ends_week": 2,
+      "w1": {
+       "sets": 2,
+       "reps": "5",
+       "per_side": true,
+       "rest_sec": "30",
+       "note": "Rib-friendly finisher for weeks 1-2. Slow"
+      },
+      "w2": {
+       "sets": 2,
+       "reps": "5",
+       "per_side": true,
+       "rest_sec": "30",
+       "note": "Rib-friendly finisher for weeks 1-2. Slow"
+      },
+      "w3": null,
+      "w4": null,
+      "w5": null
+     },
+     {
+      "move": "tgu-step",
+      "block": {
+       "n": 4,
+       "name": "Finisher"
+      },
+      "starts_week": 3,
+      "ends_week": null,
+      "w1": null,
+      "w2": null,
+      "w3": {
+       "sets": 2,
+       "reps": "3",
+       "per_side": true,
+       "rest_sec": "30",
+       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first rib-free swing day. Skip if any rib or side pain getting up."
+      },
+      "w4": {
+       "sets": 2,
+       "reps": "3",
+       "per_side": true,
+       "rest_sec": "30",
+       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first rib-free swing day. Skip if any rib or side pain getting up. Easy week (deload): 2 sets at RPE 5."
+      },
+      "w5": {
+       "sets": 2,
+       "reps": "3",
+       "per_side": true,
+       "rest_sec": "30",
+       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first rib-free swing day. Skip if any rib or side pain getting up. Progress by the rules."
+      }
+     }
+    ]
+   }
+  ],
+  "light_day": {
+   "id": "light",
+   "name": "Light Day",
+   "label": "Do a 15-20 minute Light Day instead of the full session.",
+   "warmup": [
+    "Easy march or walk in place: 1 min",
+    "Halo with the lightest bell: 5 each direction",
+    "Dead bug: 5 per side, slow",
+    "Bodyweight hip hinge: hips back, hands sliding down thighs: 8 reps",
+    "Bodyweight squat to a chair or box: 5 reps"
+   ],
+   "rest": "",
+   "items": [
+    {
+     "move": "kb-deadlift",
+     "standard": {
+      "sets": 2,
+      "reps": "",
+      "note": "RPE 4-5, at least 4 reps left",
+      "rest_sec": "60-90"
+     }
+    },
+    {
+     "move": "goblet-squat",
+     "standard": {
+      "sets": 2,
+      "reps": "",
+      "note": "RPE 4-5, at least 4 reps left",
+      "rest_sec": "60-90"
+     }
+    },
+    {
+     "move": "single-arm-row",
+     "standard": {
+      "sets": 2,
+      "reps": "",
+      "note": "RPE 4-5, at least 4 reps left",
+      "rest_sec": "60-90"
+     }
+    },
+    {
+     "move": "single-arm-press",
+     "standard": {
+      "sets": 2,
+      "reps": "",
+      "note": "RPE 4-5, at least 4 reps left",
+      "rest_sec": "60-90"
+     }
+    },
+    {
+     "move": "suitcase-carry",
+     "standard": {
+      "sets": 1,
+      "reps": "short",
+      "per_side": true,
+      "note": "One short carry per side"
+     }
+    }
+   ],
+   "notes": [
+    "Do a 15-20 minute Light Day instead of the full session.",
+    "Same warm-up, then only 2 sets of: deadlift, goblet squat, single-arm row, single-arm press at RPE 4-5 (at least 4 reps left).",
+    "One short carry per side.",
+    "No swings. No get-ups (in weeks 1-2), or only the unweighted half get-up from week 3.",
+    "Stop early if you feel dizzy or foggy."
+   ]
+  },
+  "skip_day": {
+   "trigger": "Slept under about 4 hours, feel sick, dizzy, headachy, or your heart is racing at rest.",
+   "text": "Skip lifting. Take a 10-20 minute easy walk and a few dead bugs or halos. Do not make the session up later.",
+   "keep": [
+    "dead-bug",
+    "halo"
+   ]
+  },
+  "bad_sleep": {
+   "why": "Sleep first; training is not worth wrecking recovery.",
+   "light_day_trigger": "Slept under about 6 hours, or woke up wiped out, or low energy.",
+   "light_day": [
+    "Do a 15-20 minute Light Day instead of the full session.",
+    "Same warm-up, then only 2 sets of: deadlift, goblet squat, single-arm row, single-arm press at RPE 4-5 (at least 4 reps left).",
+    "One short carry per side.",
+    "No swings. No get-ups (in weeks 1-2), or only the unweighted half get-up from week 3.",
+    "Stop early if you feel dizzy or foggy."
+   ],
+   "skip_trigger": "Slept under about 4 hours, feel sick, dizzy, headachy, or your heart is racing at rest.",
+   "skip_day": "Skip lifting. Take a 10-20 minute easy walk and a few dead bugs or halos. Do not make the session up later.",
+   "timing": "Finish training at least 3 hours before bed.",
+   "log": "If you log sleep hours, the app can show Light Day or Skip Day automatically."
+  },
+  "back_safety": {
+   "context": "Treat your lower back with respect. If you have not been cleared and still have any back pain, check with a doctor before starting hinges or swings.",
+   "hinge_moves_to_pause": [
+    "kb-deadlift",
+    "two-hand-swing",
+    "kb-rdl",
+    "single-arm-row",
+    "double-row"
+   ],
+   "stop_signs_now": [
+    "Any new or worse low-back pain during a set or in the 24 hours after, especially a sharp or catching pain.",
+    "Pain that shoots down a leg, or numbness or tingling in the leg or foot.",
+    "A sudden weak leg or foot.",
+    "Any chest pain, dizziness or fainting."
+   ],
+   "if_back_pain": [
+    "Stop the move that hurt right away and put the bell down.",
+    "Skip all hinges for now: deadlift, swing, RDL and bent-over rows.",
+    "Pain-free substitutes: goblet squat to a box, floor press, dead bug, halo, short suitcase carries only if they feel fine.",
+    "If the pain is gone within 1-2 days, restart one level easier (raised-bell deadlift, no swings) and rebuild.",
+    "If pain lasts more than 2-3 days, or it comes back at light weights, see a doctor before lifting more."
+   ],
+   "see_doctor_now": "Leg numbness or weakness, trouble with bladder or bowels, or pain that wakes you at night: get urgent medical care.",
+   "coach_note": "I am a fitness coach, not a doctor. These are training safety rules, not medical advice.",
+   "substitutes": [
+    "goblet-squat",
+    "floor-press",
+    "dead-bug",
+    "halo",
+    "suitcase-carry"
+   ]
+  },
+  "rib_caution": {
+   "summary": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
+   "stop": "Stop that move for the day on any rib or side pain.",
+   "weeks_1_2": "Use a light bell at RPE 4-5. No swings, get-ups, or floor press.",
+   "from_week_3": "From week 3 add two-hand swings, then half get-up and floor press, one new move per session.",
+   "starts_week": 3,
+   "moves": [
+    "two-hand-swing",
+    "tgu-step",
+    "floor-press"
+   ]
+  },
+  "schedule": {
+   "days": [
+    "Mon",
+    "Wed",
+    "Fri"
+   ],
+   "rule": "Keep a rest day between sessions. Any non-consecutive days work."
+  },
+  "bells": {
+   "one_bell": "Use it for everything. If it feels too light on a move, make that move harder with a pause or slow lower instead of piling on reps. If it is too heavy for the press, row or halo, lower the reps and stop there.",
+   "two_bells": "Use the lighter bell for press, row, halo and get-ups. Use the heavier bell for deadlift, swing, squat and carries.",
+   "pick_a_weight": "Week 1 should feel easy. Stop every set with at least 3 good reps left in the tank."
+  },
+  "effort": {
+   "rpe_scale": "RPE 1-10, where 10 is the most you could possibly do. Aim for RPE 5-7. Never go above 8. RPE 7 means you could still do 3 more good reps.",
+   "talk_test": "Between sets you should be able to speak a full sentence within about 1 minute. During carries and swings you can speak short phrases. If you cannot, the bell is too heavy or the rest is too short.",
+   "form_rule": "Stop the set when form slips. Quality reps only. A shorter set with good form beats a long set with bad form."
+  },
+  "rest_rules": {
+   "strength_sets_sec": "60-90",
+   "swings_sec": "30-45",
+   "supersets": "one set, then the other, then rest 60 sec between rounds"
+  },
+  "progression": {
+   "order": "Reps first, then sets, then bell size. Change only one thing per move at a time.",
+   "steps": [
+    "1. Add a rep or two each session until every set hits the top of the rep range with clean form and RPE 7 or lower.",
+    "2. Hit the top of the range on all sets in 2 sessions in a row, then add one set (max 4 sets; swings can go up to 10 sets of 5).",
+    "3. At the top of the range and the max sets for 2 sessions in a row, go up one bell size (or add the second bell where it applies) and drop back to the bottom of the range, 3 sets (6 sets for swings).",
+    "4. Carries: add steps (up to about 40 per side), then a heavier bell, using the same logic.",
+    "5. If a session feels hard, repeat it. Repeating is not failing. Never jump more than one bell size."
+   ],
+   "never": [
+    "Never add weight and reps in the same week.",
+    "Never add weight on a bad-sleep day."
+   ]
+  },
+  "deload": {
+   "scheduled": "Every 4th week (weeks 4, 8, 12): 2 sets per move at RPE 5, same bells.",
+   "also_when": "Two or more bad-sleep days in a week, or the same lift stalls 3 sessions in a row."
+  },
+  "add_moves": [
+   {
+    "move_id": "two-hand-swing",
+    "rule": "Add in week 3 if the deadlift is clean and weeks 1-2 had no back or rib pain."
+   },
+   {
+    "move_id": "one-arm-swing",
+    "rule": "After 2 sessions of 10 x 5 two-hand swings with crisp hips (bell floats to chest height, no back soreness), replace the last 4 sets with one-arm swings. Swap hands each set. Needs coach check on form first."
+   },
+   {
+    "move_id": "tgu-step",
+    "rule": "Starts week 3 (after a rib-free swing session). Half get-up with no weight or a shoe is smooth at 3 per side for 2 weeks, then add 1 full step get-up per side, no weight. After 2 clean weeks, use a light bell."
+   },
+   {
+    "move_id": "variation-day",
+    "rule": "From week 5, add one new move every 2 weeks from the swap list. Never add two at once."
+   }
+  ],
+  "swaps": {
+   "label": "From week 5: Mon/Fri = Foundation workout; Wed = Variation day (swap one basic for its cousin, one new move every 2 weeks)",
+   "swaps": [
+    {
+     "replace": "kb-deadlift",
+     "with": "kb-rdl",
+     "when": "Deadlift is at the top of its rep range for 2 sessions and back pain-free."
+    },
+    {
+     "replace": "single-arm-press",
+     "with": "floor-press",
+     "when": "From week 5 only (rib), and any time shoulders feel tired or on a rough-sleep week. Stop on any chest-wall or rib pain."
+    },
+    {
+     "replace": "single-arm-row",
+     "with": "double-row",
+     "when": "You have two bells and the single-arm row is at the top of its range."
+    },
+    {
+     "replace": "suitcase-carry",
+     "with": "farmer-carry",
+     "when": "You have two bells."
+    },
+    {
+     "replace": "suitcase-carry",
+     "with": "rack-carry",
+     "when": "Suitcase carry is solid and your wrist stays straight in the rack."
+    },
+    {
+     "replace": "goblet-squat",
+     "with": "goblet-split-squat",
+     "when": "Goblet squat is solid and you want a one-leg challenge."
+    },
+    {
+     "replace": "dead-bug",
+     "with": "plank-pull-through",
+     "when": "Dead bug is easy with no low-back arching and your shoulders and wrists feel fine."
+    }
+   ]
+  },
+  "logging": [
+   "Date",
+   "Bell size used",
+   "Sets and reps per move",
+   "RPE (1-10)",
+   "Hours slept last night",
+   "Any pain? (where, 0-10)"
+  ],
+  "learn_order": [
+   "kb-deadlift",
+   "goblet-squat",
+   "single-arm-press",
+   "single-arm-row",
+   "suitcase-carry",
+   "dead-bug",
+   "halo",
+   "two-hand-swing",
+   "tgu-step"
+  ],
+  "not_included": [
+   "No supplements, no buying advice, no diet. Training only."
+  ]
+ },
+ "references": [
+  {
+   "label": "ACE Fitness kettlebell exercise library (preferred form reference)",
+   "url": "https://www.acefitness.org/resources/everyone/exercise-library/equipment/kettlebells/",
+   "checked": "2026-12-05",
+   "http": 200
+  },
+  {
+   "label": "ACE Fitness one-weight kettlebell workout (EMOM)",
+   "url": "https://www.acefitness.org/resources/pros/expert-articles/6526/one-weight-workout-kettlebell/",
+   "checked": "2026-12-05",
+   "http": 200
+  }
+ ],
+ "content_meta": {
+  "owner": "Coach",
+  "generated": "2026-12-05",
+  "video_verification": {
+   "date_checked": "2026-12-05",
+   "method": "oEmbed 200 = public and embeddable; /embed/ID page 200; is_short = youtube.com/shorts/ID returns 200 without redirect. Title/channel from oEmbed. Thumbnails spot-checked.",
+   "limits": "A passing check proves the video is live and embeddable today, not that it will stay that way. Videos can be removed; The app shows a link if an embed fails."
+  },
+  "level_values": {
+   "basic": "Start here. Learn these first.",
+   "next": "Add after the basics feel easy (week 5+)."
+  }
+ }
+}
