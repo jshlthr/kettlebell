@@ -1,5 +1,5 @@
 /* Generated into app/sw.js by tools/build_sw.py. Do not edit app/sw.js by hand. */
-const VERSION = "5101788af207";
+const VERSION = "7a1c2e90d69c";
 const CACHE = "kb-app-" + VERSION;
 const PRECACHE = [
  "./",

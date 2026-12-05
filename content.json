@@ -4,7 +4,7 @@
   "source": "content.json",
   "source_kind": "json",
   "plan_kind": "beginner-v1",
-  "generated": "2026-12-05T15:30:10-05:00",
+  "generated": "2026-12-05T17:03:24-05:00",
   "warnings": [
    "source has no intro; using intro text from the movement guide"
   ],
@@ -729,8 +729,8 @@
  ],
  "plan": {
   "name": "Beginner kettlebell plan: 3 days a week, 1 or 2 bells",
-  "source": "Beginner plan (version 2026-12-05c)",
-  "version": "2026-12-05c",
+  "source": "Beginner plan (version 2026-12-05d)",
+  "version": "2026-12-05d",
   "notes": [
    "Weeks 1-2 are deliberately easy: relearn the moves, light bell, RPE 4-5, no swings, no get-ups, no floor press. Form over load.",
    "3 sessions a week, about 25-35 min. Keep a rest day between sessions. Any non-consecutive days work.",
@@ -1213,7 +1213,7 @@
    "summary": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
    "stop": "Stop that move for the day on any rib or side pain.",
    "weeks_1_2": "Use a light bell at RPE 4-5. No swings, get-ups, or floor press.",
-   "from_week_3": "From week 3 add two-hand swings, then half get-up, one new move per session. Floor press is a week 5+ swap only.",
+   "from_week_3": "From week 3 add two-hand swings, then the half get-up (ideally the session after a pain-free swing day). Floor press stays a week 5+ swap only.",
    "starts_week": 3,
    "moves": [
     "two-hand-swing",
