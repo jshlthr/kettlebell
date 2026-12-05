@@ -4,7 +4,7 @@
   "source": "content.json",
   "source_kind": "json",
   "plan_kind": "beginner-v1",
-  "generated": "2026-12-05T15:16:49-05:00",
+  "generated": "2026-12-05T15:30:10-05:00",
   "warnings": [
    "source has no intro; using intro text from the movement guide"
   ],
@@ -179,8 +179,9 @@
    "level": "basic",
    "order": 3,
    "back_caution": true,
-   "rib_caution": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
-   "note": "Add in week 2 only if the deadlift is clean and your back is pain-free."
+   "rib_caution": "Hold until week 3; stop on any rib/side pain.",
+   "note": "Add in week 3 only if the deadlift is clean and weeks 1-2 had no back or rib pain.",
+   "starts_week": 3
   },
   {
    "id": "single-arm-press",
@@ -470,8 +471,9 @@
    "level": "basic",
    "order": 10,
    "back_caution": false,
-   "rib_caution": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
-   "note": "Start with the half get-up (to the hand), no weight. The full get-up is added later."
+   "rib_caution": "Starts week 3, ideally the session after a pain-free swing day; skip on any rib or side pain getting up.",
+   "note": "Start with the half get-up (to the hand), no weight. The full get-up is added later.",
+   "starts_week": 3
   },
   {
    "id": "floor-press",
@@ -512,8 +514,9 @@
    "level": "next",
    "order": 11,
    "back_caution": false,
-   "rib_caution": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
-   "note": "Easy on the back and shoulder. Good swap for the press on a rough day."
+   "rib_caution": "Week 5+ swap only; stop on any chest-wall, rib or side pain.",
+   "note": "Easy on the back and shoulder. Good swap for the press on a rough day.",
+   "starts_week": 5
   },
   {
    "id": "kb-rdl",
@@ -726,8 +729,8 @@
  ],
  "plan": {
   "name": "Beginner kettlebell plan: 3 days a week, 1 or 2 bells",
-  "source": "Beginner plan (version 2026-12-05b (rib update))",
-  "version": "2026-12-05b (rib update)",
+  "source": "Beginner plan (version 2026-12-05c)",
+  "version": "2026-12-05c",
   "notes": [
    "Weeks 1-2 are deliberately easy: relearn the moves, light bell, RPE 4-5, no swings, no get-ups, no floor press. Form over load.",
    "3 sessions a week, about 25-35 min. Keep a rest day between sessions. Any non-consecutive days work.",
@@ -750,7 +753,7 @@
     "id": "w3",
     "label": "Week 3",
     "focus": "Add swings, then half get-up",
-    "change": "If weeks 1-2 had no back or rib pain: Deadlift 2 x 8, then dead-stop swings 6 x 5. Next session, if swings were rib-free, swap the dead bug finisher for half get-ups 2 x 3 per side, no weight."
+    "change": "If weeks 1-2 had no back or rib pain: Deadlift 2 x 8, then dead-stop swings 6 x 5. Next session, if swings were pain-free, swap the dead bug finisher for half get-ups 2 x 3 per side, no weight."
    },
    {
     "id": "w4",
@@ -1064,21 +1067,21 @@
        "reps": "3",
        "per_side": true,
        "rest_sec": "30",
-       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first rib-free swing day. Skip if any rib or side pain getting up."
+       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first pain-free swing day. Skip if any rib or side pain getting up."
       },
       "w4": {
        "sets": 2,
        "reps": "3",
        "per_side": true,
        "rest_sec": "30",
-       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first rib-free swing day. Skip if any rib or side pain getting up. Easy week (deload): 2 sets at RPE 5."
+       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first pain-free swing day. Skip if any rib or side pain getting up. Easy week (deload): 2 sets at RPE 5."
       },
       "w5": {
        "sets": 2,
        "reps": "3",
        "per_side": true,
        "rest_sec": "30",
-       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first rib-free swing day. Skip if any rib or side pain getting up. Progress by the rules."
+       "note": "Half get-up only (lie down, up to the hand, and back). No weight or a shoe on your fist. Add it the session after your first pain-free swing day. Skip if any rib or side pain getting up. Progress by the rules."
       }
      }
     ]
@@ -1210,7 +1213,7 @@
    "summary": "Wait until week 3; use a light bell weeks 1-2; stop if any rib or side pain.",
    "stop": "Stop that move for the day on any rib or side pain.",
    "weeks_1_2": "Use a light bell at RPE 4-5. No swings, get-ups, or floor press.",
-   "from_week_3": "From week 3 add two-hand swings, then half get-up and floor press, one new move per session.",
+   "from_week_3": "From week 3 add two-hand swings, then half get-up, one new move per session. Floor press is a week 5+ swap only.",
    "starts_week": 3,
    "moves": [
     "two-hand-swing",
@@ -1270,7 +1273,7 @@
    },
    {
     "move_id": "tgu-step",
-    "rule": "Starts week 3 (after a rib-free swing session). Half get-up with no weight or a shoe is smooth at 3 per side for 2 weeks, then add 1 full step get-up per side, no weight. After 2 clean weeks, use a light bell."
+    "rule": "Starts week 3 (after a pain-free swing session). Half get-up with no weight or a shoe is smooth at 3 per side for 2 weeks, then add 1 full step get-up per side, no weight. After 2 clean weeks, use a light bell."
    },
    {
     "move_id": "variation-day",

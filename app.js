@@ -2,7 +2,7 @@ import * as DB from "./db.js";
 import {
   esc, localDate, localTime, lastExportText, exportNudge, toCSV, makeBackup, validateBackup, planMerge, MAX_IMPORT_BYTES,
   prescription, levelSpec, slotsFor, firstNumber, formatWeight, sleepSuggestion, restSeconds, metricSuffix,
-  sessionStatus, formatLongDate, DEFAULT_SESSION_DAYS, normalizeSessionDays, weekNumberOf, isRibMove, ribDeferred, ribSummary, GENERIC_RIB,
+  sessionStatus, formatLongDate, DEFAULT_SESSION_DAYS, normalizeSessionDays, weekNumberOf, isRibMove, ribDeferred, ribSummary, ribWeekLabel, GENERIC_RIB,
 } from "./lib.js";
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -47,8 +47,19 @@ async function boot() {
 
 async function registerSW() {
   if (!("serviceWorker" in navigator)) return;
-  const had = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (had) toast("App updated. Tap Today to reload.", true); });
+  const bar = $("#update-bar");
+  const btn = $("#update-reload");
+  if (btn && !btn.dataset.bound) {
+    btn.dataset.bound = "1";
+    btn.addEventListener("click", () => location.reload());
+  }
+  const showUpdate = () => { if (bar) { bar.hidden = false; document.body.classList.add("update-available"); } };
+  // First controlling worker is the install, not an update. A later controller change means a new cache is ready.
+  let seenController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (seenController) showUpdate();
+    seenController = true;
+  });
   try { await navigator.serviceWorker.register("sw.js", { scope: "./" }); } catch (e) { console.warn("sw", e); }
 }
 
@@ -148,7 +159,7 @@ function tagsHTML(m) {
   if (m.rib_caution || isRibMove(m.id, S.content.plan, S.content.moves)) {
     const paused = S.ribPain;
     const deferred = ribDeferred(m.id, S.level, S.content.plan, S.content.moves);
-    t.push(`<span class="tag ${paused || deferred ? "draft" : ""}">${paused ? "Paused: rib or side pain" : deferred ? "Week 3+" : "Rib caution"}</span>`);
+    t.push(`<span class="tag ${paused || deferred ? "draft" : ""}">${paused ? "Paused: rib or side pain" : deferred ? esc(ribWeekLabel(m.id, S.content.plan, S.content.moves)) : "Rib caution"}</span>`);
   }
   return t.length ? `<span class="tags">${t.join("")}</span>` : "";
 }
@@ -246,8 +257,9 @@ async function todayCard(m, ps, o = {}) {
   }
   if (ps === null && o.notYet) {
     const rib = isRibMove(m.id, S.content.plan, S.content.moves);
-    return `<article class="card later" data-move="${m.id}"><div class="head"><div><h3>${esc(m.name)}</h3>${tagsHTML(m)}<div class="rx">${rib ? "Week 3+" : "Not in this week"}</div>
-      ${rib ? `<p class="muted">${esc(GENERIC_RIB)}</p>` : (m.note ? `<p class="muted">${esc(m.note)}</p>` : "")}</div></div></article>`;
+    const when = rib ? ribWeekLabel(m.id, S.content.plan, S.content.moves) : "Not in this week";
+    return `<article class="card later" data-move="${m.id}"><div class="head"><div><h3>${esc(m.name)}</h3>${tagsHTML(m)}<div class="rx">${esc(when)}</div>
+      ${rib ? `<p class="muted">${esc(ribSummary(S.content.plan, m))}</p>` : (m.note ? `<p class="muted">${esc(m.note)}</p>` : "")}</div></div></article>`;
   }
   const rx = ps ? `<div class="rx">${esc(prescription(ps))}</div>${ps.note ? `<div class="muted">${esc(ps.note)}</div>` : ""}${ps.rest_sec ? `<div class="muted">Rest ${esc(ps.rest_sec)} s</div>` : ""}` : `<div class="rx">${esc(o.sub || "Your call: a few easy sets")}</div>`;
   return `<article class="card" data-move="${m.id}">

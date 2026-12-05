@@ -239,10 +239,22 @@ export function isRibMove(id, plan, moves) {
   return ribMoveIds(plan, moves).includes(id);
 }
 /** A rib-caution move is deferred before its starts_week (default 3). */
+export function ribStartsWeek(id, plan, moves) {
+  const m = (moves || []).find((x) => x.id === id);
+  if (m && Number.isFinite(Number(m.starts_week)) && Number(m.starts_week) > 0) return Number(m.starts_week);
+  const text = (m && m.rib_caution) || "";
+  if (/week\s*5\s*\+/i.test(text)) return 5;
+  const w = String(text).match(/week\s*(\d+)/i);
+  if (w) return parseInt(w[1], 10);
+  return plan?.rib_caution?.starts_week || 3;
+}
+export function ribWeekLabel(id, plan, moves) {
+  const n = ribStartsWeek(id, plan, moves);
+  return n >= 5 ? "Week 5+" : `Week ${n}+`;
+}
 export function ribDeferred(id, levelId, plan, moves) {
   if (!isRibMove(id, plan, moves)) return false;
-  const start = plan?.rib_caution?.starts_week || 3;
-  return weekNumberOf(levelId) < start;
+  return weekNumberOf(levelId) < ribStartsWeek(id, plan, moves);
 }
 export function ribSummary(plan, move) {
   if (move && typeof move.rib_caution === "string" && move.rib_caution.trim()) return move.rib_caution.trim();

@@ -149,3 +149,9 @@ body.resting{padding-bottom:calc(168px + env(safe-area-inset-bottom))}
 #plan-start{flex:1;min-width:0;min-height:64px;font:inherit;font-weight:800;border:var(--bw) solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:8px 12px}
 #schedule-card .step label{min-width:8.5rem}
 #rib-card .hint,#schedule-card .hint{margin-top:8px}
+
+.update-bar{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:22;display:flex;align-items:center;gap:12px;background:#111;color:#fff;border:3px solid #ffb000;border-radius:16px;padding:10px 12px}
+.update-bar[hidden]{display:none}
+.update-bar p{margin:0;flex:1;font-weight:800}
+.update-bar .btn{flex:0 0 auto;background:#ffb000;color:#111;border-color:#ffb000;min-height:48px}
+body.update-available{padding-bottom:calc(200px + env(safe-area-inset-bottom))}
